@@ -1,23 +1,11 @@
-import { useEffect, useState } from "react"
-import { getAllProducts } from "../../services/API_Call"
+import {  useState } from "react"
 import type productType from "../../typescript/ProductsType"
 import UsedProducts from "../UsedProductsMap"
 import Loading from "../Loading"
 
 export default function HomeTopRatedProducts(){
     const [topRatedProducts,setTopRatedProducts]=useState<productType[]>([])
-    useEffect(()=>{
-async function getTopRatedProducts(){
-    const productsAll=await getAllProducts()
-    setTopRatedProducts(productsAll)
-}
-getTopRatedProducts()
-    },[])
-    console.log(topRatedProducts)
-    
-    const sortProducts=topRatedProducts.length>0?topRatedProducts.sort((a,b)=>b.rating-a.rating):[];
-    const topProducts=sortProducts?.slice(0,5)
-    console.log(topProducts)
+ 
     
 
     return <div className="mx-4">
