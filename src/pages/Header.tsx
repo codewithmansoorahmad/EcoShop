@@ -8,7 +8,7 @@ export default function HeaderPage(){
 
         {/* <HeaderHead/> */}
         <HeaderNav/>
-        <HeaderSearch/>
+        {/* <HeaderSearch/> */}
         <HeaderLinks/>
     </div>
 }
