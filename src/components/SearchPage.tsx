@@ -4,7 +4,10 @@ import type  { Dispatch,SetStateAction } from "react";
 import FavoritesPage from "../pages/Favorites";
 
 export default function SearchPage({setIsSearch}:{setIsSearch:Dispatch<SetStateAction<boolean>>}){
-    return <div className="fixed inset-0 backdrop-blur-sm bg-bla z-50 bg-gray-200 mx-12 my-16 rounded-xl overflow-y-auto px-3 py-2 ">
+    
+    return <>
+     <div className="fixed inset-0 z-40 backdrop-blur-sm " onClick={()=>setIsSearch(false)}></div>
+         <div className="fixed inset-0  z-50 bg-gray-200 mx-12 my-16 rounded-xl overflow-y-auto px-3 py-2 ">
 
      <div className="flex justify-between my-2">
         <h1 className="text-2xl text-green-700">EcoShop</h1>
@@ -28,10 +31,10 @@ export default function SearchPage({setIsSearch}:{setIsSearch:Dispatch<SetStateA
 
 
 
+        </div>
 
-    </div>
     
     
-
+</>
 
 }
