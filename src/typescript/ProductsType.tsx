@@ -1,12 +1,14 @@
 export default interface productType{
     id: number;
-    title: string;
-    thumbnail: string;
+    name: string;
+    image: string;
     price: number;
     discountPercentage: number;
     rating: number;
     brand: string;
     category: string;
+    description:string;
+    
     availabilityStatus: string;
     stock: number;
 }

@@ -39,81 +39,31 @@ export default function HeaderLinks() {
               navigate("/category/"+e.target.value)
             }}
           >
-            <option className="text-gray-900" value="">
-              Categories
+            <option className="text-gray-900" value="chargers">
+              Chargers
             </option>
-            <option className="text-gray-900" value="beauty">
-              Beauty
+            <option className="text-gray-900" value="airpods">
+              Air pods
             </option>
-            <option className="text-gray-900" value="fragrances">
-              Fragrances
+            <option className="text-gray-900" value="powerbanks">
+              Power Banks
             </option>
-            <option className="text-gray-900" value="furniture">
-              Furniture
+            <option className="text-gray-900" value="cables">
+              Cables
             </option>
-            <option className="text-gray-900" value="groceries">
-              Groceries
+            <option className="text-gray-900" value="smartwatches">
+              Smart watches
             </option>
-            <option className="text-gray-900" value="home-decoration">
-              Home Decoration
+            <option className="text-gray-900" value="audio">
+              Audio
             </option>
-            <option className="text-gray-900" value="kitchen-accessories">
-              Kitchen Accessories
+            <option className="text-gray-900" value="caraccessories">
+              Car Accessories
             </option>
-            <option className="text-gray-900" value="laptops">
-              Laptops
+            <option className="text-gray-900" value="speakers">
+              Speakers
             </option>
-            <option className="text-gray-900" value="mens-shirts">
-              Men's Shirts
-            </option>
-            <option className="text-gray-900" value="mens-shoes">
-              Men's Shoes
-            </option>
-            <option className="text-gray-900" value="mens-watches">
-              Men's Watches
-            </option>
-            <option className="text-gray-900" value="mobile-accessories">
-              Mobile Accessories
-            </option>
-            <option className="text-gray-900" value="motorcycle">
-              Motorcycle
-            </option>
-            <option className="text-gray-900" value="skin-care">
-              Skin Care
-            </option>
-            <option className="text-gray-900" value="smartphones">
-              Smartphones
-            </option>
-            <option className="text-gray-900" value="sports-accessories">
-              Sports Accessories
-            </option>
-            <option className="text-gray-900" value="sunglasses">
-              Sunglasses
-            </option>
-            <option className="text-gray-900" value="tablets">
-              Tablets
-            </option>
-            <option className="text-gray-900" value="tops">
-              Tops
-            </option>
-            <option className="text-gray-900" value="vehicle">
-              Vehicle
-            </option>
-            <option className="text-gray-900" value="womens-bags">
-              Women's Bags
-            </option>
-            <option className="text-gray-900" value="womens-dresses">
-              Women's Dresses
-            </option>
-            <option className="text-gray-900" value="womens-jewellery">
-              Women's Jewellery
-            </option>
-            <option className="text-gray-900" value="womens-shoes">
-              Women's Shoes
-            </option>
-            <option className="text-gray-900" value="womens-watches">
-              Women's Watches
-            </option>
+           
           </select>
         </li>
         <li>
