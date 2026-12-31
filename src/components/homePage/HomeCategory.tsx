@@ -1,5 +1,6 @@
 import { useNavigate } from "react-router-dom";
-import toChangeNameToValue from "../../typescript/ProblemsSolving";
+import {toChangeNameToValue} from "../../typescript/ProblemsSolving";
+import { getCategoryName } from "../../redux/HeaderSlice";
 
 export default function HomeCategory() {
   type porduct = {
@@ -39,6 +40,7 @@ toChangeNameToValue(products[2].name)
             onClick={() =>{
               const itemName=toChangeNameToValue(item.name)
               navigate("/category/"+itemName)
+              getCategoryName(itemName)
 
             }}
             className="flex cursor-pointer flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:shadow-md"

@@ -1,4 +1,4 @@
-interface Product {
+export  interface Product {
   id: number;
   name: string;
   category: string;
@@ -18,7 +18,7 @@ interface Product {
 }
 
 
-export const products: Product[] = [
+export  const products: Product[] = [
   {
     id: 1,
     name: "AirPods Pro 2nd Generation",
@@ -28,8 +28,8 @@ export const products: Product[] = [
     oldPrice: 10000,
     description: "Premium wireless earbuds with active noise cancellation and immersive sound.",
     images: [
-      "/images/products/airpods/airpod1/img1.jpg",
-      "/images/products/airpods/airpod1/img2.jpg"
+      "/images/products/airpods/airpod1/img1.png",
+      "/images/products/airpods/airpod1/img2.avif"
     ],
     rating: 4.8,
     reviews: 125,
@@ -54,10 +54,10 @@ export const products: Product[] = [
     oldPrice: 7500,
     description: "Lightweight wireless earbuds offering clear audio and comfortable everyday listening.",
     images: [
-      "/images/products/airpods/airpod2/img1.jpg",
-      "/images/products/airpods/airpod2/img2.jpg",
-      "/images/products/airpods/airpod2/img3.jpg",
-      "/images/products/airpods/airpod2/img4.jpg"
+      "/images/products/airpods/airpod2/img1.avif",
+      "/images/products/airpods/airpod2/img2.avif",
+      "/images/products/airpods/airpod2/img3.avif",
+      "/images/products/airpods/airpod2/img4.avif"
     ],
     rating: 4.6,
     reviews: 89,
@@ -82,9 +82,9 @@ export const products: Product[] = [
     oldPrice: 8500,
     description: "Modern wireless earbuds with a refined fit, rich sound and convenient connectivity.",
     images: [
-      "/images/products/airpods/airpod3/img1.jpg",
+      "/images/products/airpods/airpod3/img1.webp",
       "/images/products/airpods/airpod3/img2.jpg",
-      "/images/products/airpods/airpod3/img3.jpg"
+      "/images/products/airpods/airpod3/img3.avif"
     ],
     rating: 4.7,
     reviews: 76,
@@ -109,9 +109,9 @@ export const products: Product[] = [
     oldPrice: 4500,
     description: "Affordable wireless earbuds with a compact charging case and convenient touch controls.",
     images: [
-      "/images/products/airpods/airpod4/img1.jpg",
-      "/images/products/airpods/airpod4/img2.jpg",
-      "/images/products/airpods/airpod4/img3.jpg"
+      "/images/products/airpods/airpod4/img1.avif",
+      "/images/products/airpods/airpod4/img2.avif",
+      "/images/products/airpods/airpod4/img3.avif"
     ],
     rating: 4.4,
     reviews: 52,
@@ -436,7 +436,7 @@ export const products: Product[] = [
     oldPrice: 2200,
     description: "Compact dual USB-A wall charger that allows you to charge two devices conveniently.",
     images: [
-      "/images/products/chargers/charger1/img1.jpg",
+      "/images/products/chargers/charger1/img1.png",
       "/images/products/chargers/charger1/img2.jpg"
     ],
     rating: 4.6,
@@ -462,8 +462,8 @@ export const products: Product[] = [
     oldPrice: 5500,
     description: "Powerful multi-port charger designed to charge smartphones, tablets and compatible laptops.",
     images: [
-      "/images/products/chargers/charger2/img1.jpg",
-      "/images/products/chargers/charger2/img2.jpg"
+      "/images/products/chargers/charger2/img1.png",
+      "/images/products/chargers/charger2/img2.avif"
     ],
     rating: 4.9,
     reviews: 110,
@@ -488,9 +488,9 @@ export const products: Product[] = [
     oldPrice: 4200,
     description: "Small and efficient GaN wall charger offering convenient fast charging in a compact design.",
     images: [
-      "/images/products/chargers/charger3/img1.jpg",
+      "/images/products/chargers/charger3/img1.avif",
       "/images/products/chargers/charger3/img2.jpg",
-      "/images/products/chargers/charger3/img3.jpg"
+      "/images/products/chargers/charger3/img3.avif"
     ],
     rating: 4.8,
     reviews: 92,
@@ -515,11 +515,11 @@ export const products: Product[] = [
     oldPrice: 3500,
     description: "Compact 20W USB-C power adapter designed for fast charging compatible iPhone and other USB-C devices.",
     images: [
-      "/images/products/chargers/charger4/img1.jpg",
-      "/images/products/chargers/charger4/img2.jpg",
-      "/images/products/chargers/charger4/img3.jpg",
-      "/images/products/chargers/charger4/img4.jpg",
-      "/images/products/chargers/charger4/img5.jpg"
+      "/images/products/chargers/charger4/img1.png",
+      "/images/products/chargers/charger4/img2.avif",
+      "/images/products/chargers/charger4/img3.avif",
+      "/images/products/chargers/charger4/img4.avif",
+      "/images/products/chargers/charger4/img5.avif"
     ],
     rating: 4.7,
     reviews: 135,
@@ -544,10 +544,10 @@ export const products: Product[] = [
     oldPrice: 3200,
     description: "Reliable fast charging wall adapter designed for compatible Samsung Galaxy smartphones and other USB-C devices.",
     images: [
-      "/images/products/chargers/charger5/img1.jpg",
-      "/images/products/chargers/charger5/img2.jpg",
-      "/images/products/chargers/charger5/img3.jpg",
-      "/images/products/chargers/charger5/img4.jpg"
+      "/images/products/chargers/charger5/img1.avif",
+      "/images/products/chargers/charger5/img2.avif",
+      "/images/products/chargers/charger5/img3.avif",
+      "/images/products/chargers/charger5/img4.avif"
     ],
     rating: 4.8,
     reviews: 105,

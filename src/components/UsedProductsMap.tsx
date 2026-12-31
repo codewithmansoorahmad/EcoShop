@@ -1,13 +1,13 @@
 
 import { Heart } from "lucide-react";
-import type productType from "../typescript/ProductsType";
 import { useDispatch } from "react-redux";
 import { addFavorites } from "../redux/FavoriteSlice";
 import { useState } from "react";
 import { useAppSelector } from "../redux/Hook";
+import type { Product } from "../typescript/ProductsCode";
 
 interface typeProducts {
-  products: productType[];
+  products: Product[];
 }
 export default function UsedProducts({ products }: typeProducts) {
 const dispatch=useDispatch();
@@ -16,7 +16,7 @@ const favorite=useAppSelector((state)=>state.favorites.favoriteProducts)
 console.log(favorite)
   return (
     <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
-      {products.map((item: productType) => {
+      {products.map((item: Product) => {
         return (
           <div
             key={item.id}
@@ -32,14 +32,14 @@ onClick={()=>{dispatch(addFavorites(item))
               </button>
 
               <img
-                src={item.thumbnail}
-                alt={item.title}
+                src={item.images[0]}
+                alt={item.name}
                 className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-110"
               />
 
-              <span className="absolute bottom-2 left-2 rounded-full bg-[#245C3A] px-2 py-1 text-[10px] font-semibold text-white">
+              {/* <span className="absolute bottom-2 left-2 rounded-full bg-[#245C3A] px-2 py-1 text-[10px] font-semibold text-white">
                 {item.discountPercentage}% OFF
-              </span>
+              </span> */}
             </div>
 
             <div className="flex flex-1 flex-col gap-2 pt-3">
@@ -48,7 +48,7 @@ onClick={()=>{dispatch(addFavorites(item))
               </p>
 
               <h3 className="line-clamp-2 text-sm font-bold text-gray-800 sm:text-base">
-                {item.title}
+                {item.name}
               </h3>
 
               <p className="truncate text-xs text-gray-500">
@@ -63,10 +63,10 @@ onClick={()=>{dispatch(addFavorites(item))
                   ⭐ {item.rating}
                 </p>
               </div>
-
+{/* 
               <p className="text-xs text-gray-500">
                 {item.availabilityStatus}
-              </p>
+              </p> */}
 
               <button className="mt-auto w-full rounded-lg bg-[#245C3A] py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#1B472C]">
                 Add to Cart
