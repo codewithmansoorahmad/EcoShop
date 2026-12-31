@@ -1,12 +1,14 @@
 import { Menu, X } from "lucide-react";
-import { useState } from "react";
-import { NavLink, useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { NavLink, useLocation, useNavigate, useParams } from "react-router-dom";
 import { useAppSelector } from "../../redux/Hook";
 
 export default function HeaderLinks() {
   const [isIcon, setIsIcon] = useState<boolean>(false);
   const navigate=useNavigate()
-  const categoryVal=useAppSelector((state)=>state.header.categoryName)
+  const location=useLocation()
+  console.log(location.pathname.split("/")[2])
+ const category=location.pathname.split("/")[2]||""
 
   return (
     <div className="relative mx-5 my-3 rounded-md py-2 px-2 bg-green-800 text-white">
@@ -34,13 +36,13 @@ export default function HeaderLinks() {
         <li>
           <select
             className="cursor-pointer border-none outline-none -ml-1.25"
+            value={category}
             onChange={(e) => {
               setIsIcon(false);
-
-              navigate("/category/"+e.target.value)
+navigate("/category/"+e.target.value+"/products")
             }}
           >
-            <option className="text-gray-900" value=""
+            <option className="text-gray-900" value="all"
 >
               All
             </option>

@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import {toChangeNameToValue} from "../../typescript/ProblemsSolving";
 import { getCategoryName } from "../../redux/HeaderSlice";
+import { useDispatch } from "react-redux";
 
 export default function HomeCategory() {
   type porduct = {
@@ -9,6 +10,7 @@ export default function HomeCategory() {
     img: string;
   };
   const navigate=useNavigate()
+  const dispatch=useDispatch()
 
   const products: porduct[] = [
     { id: 1, name: "Chargers", img: "/images/categories/chargersbanner.png" },
@@ -39,9 +41,8 @@ toChangeNameToValue(products[2].name)
             key={item.id}
             onClick={() =>{
               const itemName=toChangeNameToValue(item.name)
-              navigate("/category/"+itemName)
-              getCategoryName(itemName)
-
+              navigate("/category/"+itemName+"/products")
+dispatch(getCategoryName(itemName))
             }}
             className="flex cursor-pointer flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition hover:shadow-md"
           >

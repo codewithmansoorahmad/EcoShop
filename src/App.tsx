@@ -20,7 +20,7 @@ function App() {
       <Route path="/Favorites" element={<FavoritesPage/>} />
       <Route path="/Login" element={<Login/>} />
       <Route path="/Cart" element={<CartItems/>} />
-      <Route path="/category/:category" element={<CategoryPage/>} />
+      <Route path="/category/:category/products" element={<CategoryPage/>} />
       <Route path="/*" element={<PageNotFound/>}/>
     </Routes>
       </>
