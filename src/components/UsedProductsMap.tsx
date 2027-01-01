@@ -53,11 +53,14 @@ onClick={()=>{dispatch(addFavorites(item))
               <p className="truncate text-xs text-gray-500">
                 {item.brand?`Brand: ${item.brand}`:"Brand: N/A"}
               </p>
-
+  <p className="text-green-700 self-start bg-green-300 px-1 rounded-md ">
+                  {item.isNew && "NEW "}
+                </p>
               <div className="flex items-center justify-between gap-1">
                 <p className="text-lg font-bold text-[#245C3A]">
                   ${item.price}
                 </p>
+              
                 <p className="text-xs font-medium text-amber-500">
                   ⭐ {item.rating}
                 </p>

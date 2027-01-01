@@ -8,6 +8,7 @@ import CartItems from "./pages/Cart"
 import CategoryPage from "./pages/Category"
 import PageNotFound from "./pages/404"
 import Loading from "./components/Loading"
+import NewArrival from "./pages/NewArrival"
 
 function App() {
 
@@ -20,6 +21,7 @@ function App() {
       <Route path="/Favorites" element={<FavoritesPage/>} />
       <Route path="/Login" element={<Login/>} />
       <Route path="/Cart" element={<CartItems/>} />
+      <Route path="/NewArrivals" element={<NewArrival/>} />
       <Route path="/category/:category/products" element={<CategoryPage/>} />
       <Route path="/*" element={<PageNotFound/>}/>
     </Routes>
