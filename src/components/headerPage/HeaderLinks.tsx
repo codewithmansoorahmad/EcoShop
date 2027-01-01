@@ -7,7 +7,6 @@ export default function HeaderLinks() {
   const [isIcon, setIsIcon] = useState<boolean>(false);
   const navigate=useNavigate()
   const location=useLocation()
-  console.log(location.pathname.split("/")[2])
  const category=location.pathname.split("/")[2]||""
 
   return (
@@ -42,8 +41,7 @@ export default function HeaderLinks() {
 navigate("/category/"+e.target.value+"/products")
             }}
           >
-            <option className="text-gray-900" value="all"
->
+            <option className="text-gray-900" value="all">
               All
             </option>
             <option className="text-gray-900" value="chargers">
